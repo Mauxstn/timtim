@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refer a Friend - TimTim</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-card">
+            <!-- Header Section -->
+            <header class="form-header">
+                <h1 class="form-title">Refer a Friend</h1>
+                <p class="form-subtitle">Help us rebuild the TimTim team with talented people like you.</p>
+                <div class="incentive-banner">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 0L9.5 5L15 6.5L9.5 8L8 13L6.5 8L1 6.5L6.5 5L8 0Z" fill="#E39776"/>
+                    </svg>
+                    <span>Successful referrals are eligible for rewards!</span>
+                </div>
+            </header>
+
+            <!-- Form -->
+            <form id="referralForm" class="referral-form">
+                <!-- Employee Information Section -->
+                <section class="form-section">
+                    <h2 class="section-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" fill="#E5E2E1"/>
+                            <path d="M10 12C4.47715 12 0 16.4772 0 22H20C20 16.4772 15.5228 12 10 12Z" fill="#E5E2E1"/>
+                        </svg>
+                        Employee Information
+                    </h2>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="employeeFirstName">First Name</label>
+                            <input type="text" id="employeeFirstName" name="employeeFirstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="employeeLastName">Last Name</label>
+                            <input type="text" id="employeeLastName" name="employeeLastName" required>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Friend Information Section -->
+                <section class="form-section">
+                    <h2 class="section-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 10C12.7614 10 15 7.76142 15 5C15 2.23858 12.7614 0 10 0C7.23858 0 5 2.23858 5 5C5 7.76142 7.23858 10 10 10Z" fill="#E39776"/>
+                            <path d="M10 12C4.47715 12 0 16.4772 0 22H20C20 16.4772 15.5228 12 10 12Z" fill="#E39776"/>
+                        </svg>
+                        Friend Information
+                    </h2>
+                    <div class="form-group">
+                        <label for="friendFullName">Full Name</label>
+                        <input type="text" id="friendFullName" name="friendFullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="friendEmail">Email Address</label>
+                        <input type="email" id="friendEmail" name="friendEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="friendPhone">Phone Number</label>
+                        <input type="tel" id="friendPhone" name="friendPhone" required>
+                    </div>
+                </section>
+
+                <!-- Recommendation Section -->
+                <section class="form-section">
+                    <h2 class="section-title">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 0L12.5 7.5L20 10L12.5 12.5L10 20L7.5 12.5L0 10L7.5 7.5L10 0Z" fill="#E39776"/>
+                        </svg>
+                        Recommendation
+                    </h2>
+                    <div class="form-group">
+                        <label for="recommendation">Why would this person be a great addition to the TimTim team?</label>
+                        <textarea id="recommendation" name="recommendation" rows="4" placeholder="Share what makes your friend exceptional - their skills, personality, or why they'd thrive at TimTim..." required></textarea>
+                    </div>
+                </section>
+
+                <!-- Consent Section -->
+                <section class="form-section">
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required>
+                        <label for="consent" class="checkbox-label">
+                            I confirm that I have permission to share this person's contact information with TimTim and that they're interested in joining our team.
+                        </label>
+                    </div>
+                </section>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">
+                        Submit Referral
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 0L8 6L2 8L8 10L10 16L12 10L18 8L12 6L10 0Z" fill="white"/>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+
+            <!-- Success Message (Hidden by default) -->
+            <div id="successMessage" class="success-message" style="display: none;">
+                <div class="success-icon">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="30" fill="#E39776"/>
+                        <path d="M20 30L26 36L40 22" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h2>Thank You!</h2>
+                <p>Your referral has been successfully submitted. We appreciate you helping us rebuild the TimTim team with exceptional talent!</p>
+                <p class="reward-info">Our team will review your submission and contact you about the reward process once your friend is hired.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
